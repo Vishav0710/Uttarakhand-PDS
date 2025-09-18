@@ -1,0 +1,195 @@
+{
+  "status": 1,
+  "data": [
+    {
+      "From ID": "513001",
+      "From name": "BG_32",
+      "from district": "Haridwar",
+      "from lat": "29.9299846",
+      "from long": "78.1270842",
+      "commodity": "Wheat",
+      "quantity": "27.694",
+      "from": "BG"
+    },
+    {
+      "From ID": "513001",
+      "From name": "BG_32",
+      "from district": "Haridwar",
+      "from lat": "29.9299846",
+      "from long": "78.1270842",
+      "commodity": "Wheat",
+      "quantity": "10.34",
+      "from": "BG"
+    },
+    {
+      "From ID": "513001",
+      "From name": "BG_32",
+      "from district": "Haridwar",
+      "from lat": "29.9299846",
+      "from long": "78.1270842",
+      "commodity": "Rice",
+      "quantity": "38.25",
+      "from": "BG"
+    },
+    {
+      "From ID": "513001",
+      "From name": "BG_32",
+      "from district": "Haridwar",
+      "from lat": "29.9299846",
+      "from long": "78.1270842",
+      "commodity": "Rice",
+      "quantity": "28.575",
+      "from": "BG"
+    },
+    {
+      "From ID": "509001",
+      "From name": "IG_138",
+      "from district": "Almora",
+      "from lat": "29.5978415",
+      "from long": "79.6579656",
+      "commodity": "Wheat",
+      "quantity": "4.807",
+      "from": "IG"
+    },
+    {
+      "From ID": "509001",
+      "From name": "IG_138",
+      "from district": "Almora",
+      "from lat": "29.5978415",
+      "from long": "79.6579656",
+      "commodity": "Wheat",
+      "quantity": "14.383",
+      "from": "IG"
+    },
+    {
+      "From ID": "509001",
+      "From name": "IG_138",
+      "from district": "Almora",
+      "from lat": "29.5978415",
+      "from long": "79.6579656",
+      "commodity": "Rice",
+      "quantity": "10.543",
+      "from": "IG"
+    },
+    {
+      "From ID": "509001",
+      "From name": "IG_138",
+      "from district": "Almora",
+      "from lat": "29.5978415",
+      "from long": "79.6579656",
+      "commodity": "Rice",
+      "quantity": "31.042",
+      "from": "IG"
+    }
+  ],
+  "fci_data": [
+    {
+      "State Name": "",
+      "WH_District": "Garhwal",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI1",
+      "Type": "FCI",
+      "WH_Lat": "30.0832745",
+      "WH_Long": "78.3675659",
+      "Storage_Capacity": "7000",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Dehradun",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI2",
+      "Type": "FCI",
+      "WH_Lat": "30.24152",
+      "WH_Long": "78.13376",
+      "Storage_Capacity": "15000",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Dehradun",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI3",
+      "Type": "FCI",
+      "WH_Lat": "30.4638",
+      "WH_Long": "77.7624",
+      "Storage_Capacity": "60000",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Nainital",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI4",
+      "Type": "FCI",
+      "WH_Lat": "29.1058",
+      "WH_Long": "79.5186",
+      "Storage_Capacity": "41760",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Udhamsinghnagar",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI5",
+      "Type": "FCI",
+      "WH_Lat": "29.20307",
+      "WH_Long": "78.97257",
+      "Storage_Capacity": "8000",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Garhwal",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI6",
+      "Type": "FCI",
+      "WH_Lat": "29.756003",
+      "WH_Long": "78.49727",
+      "Storage_Capacity": "5000",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Dehradun",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI7",
+      "Type": "FCI",
+      "WH_Lat": "30.1236",
+      "WH_Long": "78.2846",
+      "Storage_Capacity": "20720",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Chamoli",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI8",
+      "Type": "FCI",
+      "WH_Lat": "30.233795",
+      "WH_Long": "79.257172",
+      "Storage_Capacity": "60480",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    },
+    {
+      "State Name": "",
+      "WH_District": "Garhwal",
+      "WH_Name": "Abc",
+      "WH_ID": "FCI9",
+      "Type": "FCI",
+      "WH_Lat": "30.21211",
+      "WH_Long": "78.76509",
+      "Storage_Capacity": "9000",
+      "Owned/Rented": "",
+      "quantity of Wheat stored (Quintals)": ""
+    }
+  ]
+}
